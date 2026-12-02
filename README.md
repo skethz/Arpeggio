@@ -5,6 +5,7 @@ Official implementation of the **delta-encoded Ising engine** with its two flip 
 By **Seungki Hong** and **Taekwang Jang**<br>
 ETH AI Center, ETH Zurich
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01452-B31B1B?logo=arxiv)](https://arxiv.org/abs/2612.01452)
 [![Code](https://img.shields.io/badge/Code-GitHub-8C1515?logo=github)](https://github.com/skethz/Arpeggio)
 [![Figures](https://img.shields.io/badge/Figures-5-8C1515)](figures/)
 [![Results](https://img.shields.io/badge/Results-Tables-8C1515)](#results)
@@ -203,6 +204,9 @@ The estimates exclude schedule loading, MMSE, MMSE-SIC, radius selection, mappin
   title = {Test in Parallel, Flip in Sequence: A Delta-Encoded Ising Engine for MIMO Detection},
   author = {Seungki Hong and Taekwang Jang},
   year = {2026},
-  url = {https://github.com/skethz/Arpeggio}
+  eprint = {2612.01452},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.IT},
+  url = {https://arxiv.org/abs/2612.01452}
 }
 ```
